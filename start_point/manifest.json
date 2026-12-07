@@ -1,5 +1,5 @@
 {
-  "image_name": "ghcr.io/cyber-dojo-languages/kotlin_kotest:6f0b72e@sha256:ad770dd8491c44df2d04974c3c02c8e4b46417580bf728dbefeb74273cf86bc7",
+  "image_name": "ghcr.io/cyber-dojo-languages/kotlin_kotest:54e8fdd@sha256:2c19d94a734dc7cce2cf36c050863649f1b477aa657bc3fb88b84b4d5915d6d8",
   "display_name": "Kotlin 2.4.21, Kotest 6.2.7",
   "language": [
     "Kotlin",
